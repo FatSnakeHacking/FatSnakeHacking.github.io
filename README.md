@@ -3,7 +3,7 @@ Cybersecurity content creator documenting a journey
 from beginner to bug bounty hunter.
 
 ## Links
-- YouTube: [[FatSnakeHacking](https://www.youtube.com/@FatSnakeHacking)
+- YouTube: [FatSnakeHacking](https://www.youtube.com/@FatSnakeHacking)
 - Twitter: [FatSnakeHacking](https://x.com/FatSnakeHacking)
 
 ## About
